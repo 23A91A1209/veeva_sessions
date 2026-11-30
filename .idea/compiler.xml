@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="EdgeDriver" />
+        <module name="Automation (1)" />
+        <module name="Automation (2)" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Automation" target="27" />
+      <module name="Day1" target="27" />
+      <module name="DropDown" target="27" />
+      <module name="Explict" target="27" />
+      <module name="webbrowser-interaction" target="27" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

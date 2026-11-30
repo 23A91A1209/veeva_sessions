@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="eaf132ba-234b-4343-bca8-7d5db09117da" name="Changes" comment="Dropdown testing code added">
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day1/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/ExplicitWait.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/FluentWaitExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/ImplicitWait.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/ThreasSleepDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day11/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day11/WindowHandlingDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day12/AlertsTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day12/FramesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day12/WindowsTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day2/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day2/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day3/FirstTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day3/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day4/LoginTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day4/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day5/MultiBrowser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day5/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day6/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day7/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day7/XPathCssDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day8/LocatorsDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day8/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/elementStateChecks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getAttribute.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getText.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/navigation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day1/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day1/src/main/java/org.example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day10/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day10/src/main/java/org.example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day10/target/classes/org/example/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/src/main/java/org.example/ExplicitWait.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/src/main/java/org.example/FluentWaitExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/src/main/java/org.example/ImplicitWait.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/src/main/java/org.example/WaitDifference.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/target/classes/org/example/ExplicitWait.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/target/classes/org/example/FluentWaitExample.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day11/target/classes/org/example/ImplicitWait.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/src/main/java/org.example/AlertsTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/src/main/java/org.example/FramesTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/src/main/java/org.example/WindowsTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/target/classes/org/example/AlertsTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/target/classes/org/example/FramesTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day12/target/classes/org/example/WindowsTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day2/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day2/src/main/java/org.example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day2/target/classes/org/example/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day3/readme.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day4/readme.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day5/readme.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Day6/readme.md" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="module" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="README" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;23A91A1209&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/23A91A1209/veeva_sessions.git&quot;,
+    &quot;accountId&quot;: &quot;99195b55-b098-4787-9719-c57fa6c37a1f&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001480119049044" />
+      <entry key="S2" value="1.1133464187599753" />
+      <entry key="S5" value="1.5125506319068545" />
+      <entry key="S10" value="1.9573332827721521" />
+      <entry key="S30" value="2.5429238081521692" />
+      <entry key="S60" value="2.7535310394390082" />
+      <entry key="M2" value="2.8718828224078425" />
+      <entry key="M5" value="2.9624724980752806" />
+      <entry key="M10" value="3.3344065278798793" />
+      <entry key="M15" value="4.668806426164011" />
+      <entry key="M30" value="17.761684612348173" />
+      <entry key="H1" value="59.78594195650538" />
+      <entry key="H2" value="125.28102316441789" />
+      <entry key="H4" value="191.30151122261083" />
+      <entry key="D1" value="286.378812755479" />
+      <entry key="W1" value="308.98786936648656" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.6108095958422868E-211" />
+      <entry key="S30" value="6.034458918765397E-71" />
+      <entry key="S60" value="1.0167413579151846E-35" />
+      <entry key="M2" value="4.88638333102922E-18" />
+      <entry key="M5" value="2.2137860648305052E-7" />
+      <entry key="M10" value="8.091924308764299E-4" />
+      <entry key="M15" value="0.012508204879197444" />
+      <entry key="M30" value="0.19566473634261658" />
+      <entry key="H1" value="0.8106626416749223" />
+      <entry key="H2" value="1.7780009721613277" />
+      <entry key="H4" value="2.819731018508698" />
+      <entry key="D1" value="4.493962384511993" />
+      <entry key="W1" value="4.922747014393932" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8526348917679567" />
+      <entry key="MS500" value="0.9687597786187772" />
+      <entry key="S2" value="1.1041235722069094" />
+      <entry key="S5" value="1.5066643587856434" />
+      <entry key="S10" value="1.9529253314710602" />
+      <entry key="S30" value="2.5407502734185274" />
+      <entry key="S60" value="2.7523126583834916" />
+      <entry key="M2" value="2.871236210459452" />
+      <entry key="M5" value="2.9621733871963842" />
+      <entry key="M10" value="3.3348359167937005" />
+      <entry key="M15" value="4.680737844059084" />
+      <entry key="M30" value="17.955970775786728" />
+      <entry key="H1" value="60.59396498049912" />
+      <entry key="H2" value="127.05570158293129" />
+      <entry key="H4" value="194.1183266241019" />
+      <entry key="D1" value="290.8719377216455" />
+      <entry key="W1" value="313.9104839151338" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MJXbdkkWnXDSbkKUBGQGRE352l" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AlertsTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExplicitWait.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FramesTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ImplicitWait.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoginTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WindowsTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;web.server&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="LoginTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="27" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="Day4.LoginTest" />
+      <module name="Automation (2)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LoginTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eaf132ba-234b-4343-bca8-7d5db09117da" name="Changes" comment="" />
+      <created>1795069716603</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795069716603</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Added Day 1 Selenium automation code" />
+    <MESSAGE value="Added Day 2 Selenium automation code moto automate the login process of the Maya student portal and verify whether the login functionality works correctly." />
+    <MESSAGE value="added firefox browser" />
+    <MESSAGE value="added edge browser" />
+    <MESSAGE value="Dropdown testing code added" />
+    <option name="LAST_COMMIT_MESSAGE" value="Dropdown testing code added" />
+  </component>
+</project>
