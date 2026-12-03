@@ -5,27 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="eaf132ba-234b-4343-bca8-7d5db09117da" name="Changes" comment="Dropdown testing code added">
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Selenium/Automation/Automation (2).iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Bascis/BrowserCommands.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day13/Hovering.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Pages/LoginPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/test/java/Tests/LoginTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Pages/Navgigations.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/test/java/Tests/NavigationsTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Selenium/Automation/src/test/java/Tests/main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/ThreasSleepDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day10/ThreadSleepDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day4/LoginTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day4/LoginTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day5/MultiBrowser.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day5/MultiBrowsers.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day7/XPathCssDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day7/XPathCssDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day8/LocatorsDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day8/LocatorsDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/elementStateChecks.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/elementStateChecks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getAttribute.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getAttribute.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getText.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/getText.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/navigation.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Day9/navigation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Selenium/Automation/target/classes/Day4/LoginTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/target/classes/Day4/LoginTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Pages/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/main/java/Pages/LoginPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Automation/src/test/java/Tests/LoginTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/src/test/java/Tests/LoginTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Automation/target/classes/Pages/LoginPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/target/classes/Pages/LoginPage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Selenium/Automation/target/classes/Tests/LoginTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium/Automation/target/classes/Tests/LoginTest.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,61 +50,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000001406" />
-      <entry key="S30" value="1.0001115515493688" />
-      <entry key="S60" value="1.0237460152234052" />
-      <entry key="M2" value="1.5140112828761092" />
-      <entry key="M5" value="7.057517920532423" />
-      <entry key="M10" value="20.854999199528343" />
-      <entry key="M15" value="34.16692859200133" />
-      <entry key="M30" value="71.02849516753727" />
-      <entry key="H1" value="144.95214801763436" />
-      <entry key="H2" value="277.30791203955465" />
-      <entry key="H4" value="448.0275134263711" />
-      <entry key="D1" value="759.1146683620907" />
-      <entry key="W1" value="843.6063089525272" />
+      <entry key="MS100" value="1.000000000000699" />
+      <entry key="MS500" value="1.0037481856528851" />
+      <entry key="S2" value="1.3274180234450326" />
+      <entry key="S5" value="1.9436860830787661" />
+      <entry key="S10" value="2.5431792285792305" />
+      <entry key="S30" value="4.5792849859358284" />
+      <entry key="S60" value="6.171293342103113" />
+      <entry key="M2" value="7.514225532060841" />
+      <entry key="M5" value="11.974917503412554" />
+      <entry key="M10" value="24.633841055858294" />
+      <entry key="M15" value="38.35173100878733" />
+      <entry key="M30" value="78.30306474233947" />
+      <entry key="H1" value="156.3617857950529" />
+      <entry key="H2" value="300.7895098445069" />
+      <entry key="H4" value="506.6617136103505" />
+      <entry key="D1" value="929.1700134740762" />
+      <entry key="W1" value="1052.2494347110367" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.0273013842960433E-83" />
-      <entry key="S5" value="9.864375869151192E-34" />
-      <entry key="S10" value="3.4531124048831923E-17" />
-      <entry key="S30" value="6.177091699454464E-6" />
-      <entry key="S60" value="0.0047832574664634225" />
-      <entry key="M2" value="0.13768477182773708" />
-      <entry key="M5" value="1.2343465641395788" />
-      <entry key="M10" value="3.485073727150961" />
-      <entry key="M15" value="5.485781144331285" />
-      <entry key="M30" value="9.70930177167256" />
-      <entry key="H1" value="14.25178024374822" />
-      <entry key="H2" value="18.674684450883223" />
-      <entry key="H4" value="22.736470822897285" />
-      <entry key="D1" value="29.052347909932507" />
-      <entry key="W1" value="30.700580268536243" />
+      <entry key="MS100" value="0.045752677998300795" />
+      <entry key="MS500" value="0.5396141182522136" />
+      <entry key="S2" value="0.8570789442280999" />
+      <entry key="S5" value="0.9401742025091261" />
+      <entry key="S10" value="0.9696258054059442" />
+      <entry key="S30" value="0.9897712202204124" />
+      <entry key="S60" value="0.9953679489765828" />
+      <entry key="M2" value="1.0293279375538469" />
+      <entry key="M5" value="1.9683123514966359" />
+      <entry key="M10" value="5.876399706312327" />
+      <entry key="M15" value="10.327670090330303" />
+      <entry key="M30" value="21.193627368131033" />
+      <entry key="H1" value="34.51424190824303" />
+      <entry key="H2" value="47.870345348329856" />
+      <entry key="H4" value="59.146309580109374" />
+      <entry key="D1" value="74.58969418643485" />
+      <entry key="W1" value="78.329699062976" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6353965187626536E-5" />
-      <entry key="MS500" value="0.11033787453633184" />
-      <entry key="S2" value="0.5763431733994321" />
-      <entry key="S5" value="0.8021811663524864" />
-      <entry key="S10" value="0.8956456700909634" />
-      <entry key="S30" value="0.9640396861278147" />
-      <entry key="S60" value="1.0094834609238712" />
-      <entry key="M2" value="1.6343803118130105" />
-      <entry key="M5" value="8.25558907223146" />
-      <entry key="M10" value="24.287381800999974" />
-      <entry key="M15" value="39.595355627520995" />
-      <entry key="M30" value="80.68086189707638" />
-      <entry key="H1" value="159.1566125356865" />
-      <entry key="H2" value="295.9486179351822" />
-      <entry key="H4" value="470.74203916667796" />
-      <entry key="D1" value="788.1620474352253" />
-      <entry key="W1" value="874.3061302608171" />
+      <entry key="MS100" value="0.04575293889825017" />
+      <entry key="MS500" value="0.5881011310662244" />
+      <entry key="S2" value="1.4906999974970845" />
+      <entry key="S5" value="2.394035761168841" />
+      <entry key="S10" value="3.1865878627765434" />
+      <entry key="S30" value="5.410878121607863" />
+      <entry key="S60" value="7.071907324923809" />
+      <entry key="M2" value="8.489322552851291" />
+      <entry key="M5" value="13.908195733970313" />
+      <entry key="M10" value="30.470429346541863" />
+      <entry key="M15" value="48.635865760262504" />
+      <entry key="M30" value="99.45080176067363" />
+      <entry key="H1" value="190.83170985968837" />
+      <entry key="H2" value="348.62235737005415" />
+      <entry key="H4" value="565.7810270562607" />
+      <entry key="D1" value="1003.7529452438998" />
+      <entry key="W1" value="1130.5780818514463" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -129,50 +116,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AlertsTest.executor": "Run",
-    "Application.App.executor": "Run",
-    "Application.BrowserCommands.executor": "Run",
-    "Application.ExplicitWait.executor": "Run",
-    "Application.FirstTest.executor": "Run",
-    "Application.FramesTest.executor": "Run",
-    "Application.Hovering.executor": "Run",
-    "Application.ImplicitWait.executor": "Run",
-    "Application.LocatorsDemo.executor": "Run",
-    "Application.LoginTest.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.MultiBrowsers.executor": "Run",
-    "Application.Tests.LoginTest.executor": "Run",
-    "Application.ThreadSleepDemo.executor": "Run",
-    "Application.WindowsTest.executor": "Run",
-    "Application.XPathCssDemo.executor": "Run",
-    "Application.elementStateChecks.executor": "Run",
-    "Application.getAttribute.executor": "Run",
-    "Application.getText.executor": "Run",
-    "Application.navigation.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "web.server"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AlertsTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BrowserCommands.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExplicitWait.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FirstTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FramesTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Hovering.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ImplicitWait.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LocatorsDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoginTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiBrowsers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Tests.LoginTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThreadSleepDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WindowsTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.XPathCssDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.elementStateChecks.executor&quot;: &quot;Run&quot;,
+    &quot;Application.getAttribute.executor&quot;: &quot;Run&quot;,
+    &quot;Application.getText.executor&quot;: &quot;Run&quot;,
+    &quot;Application.main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.navigation.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;web.server&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Application.Tests.LoginTest">
+}</component>
+  <component name="RunManager" selected="Application.main">
     <configuration name="BrowserCommands" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Bascis.BrowserCommands" />
       <module name="Automation (2)" />
@@ -212,21 +200,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoginTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="27" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="Day4.LoginTest" />
-      <module name="Automation (2)" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Tests.LoginTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Tests.LoginTest" />
       <module name="Automation (2)" />
@@ -240,13 +213,26 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Tests.main" />
+      <module name="Automation (2)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.main" />
         <item itemvalue="Application.Tests.LoginTest" />
         <item itemvalue="Application.ImplicitWait" />
         <item itemvalue="Application.BrowserCommands" />
         <item itemvalue="Application.Hovering" />
-        <item itemvalue="Application.LoginTest" />
       </list>
     </recent_temporary>
   </component>
