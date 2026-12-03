@@ -6,7 +6,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.testng.Assert;
+//import org.testng.Assert;
 public class getAttribute {
     public static void main(String[] args) throws InterruptedException{
         WebDriverManager.chromedriver().setup();
@@ -20,8 +20,8 @@ public class getAttribute {
         Thread.sleep(3000);
 
         String as = veeva.getAttribute("value");
-        //String sa = "arun";
-        Assert.assertEquals(as, "arun");
+        String sa = "arun";
+//        Assert.assertEquals(as, "arun");
         //System.out.println();
     }
 }

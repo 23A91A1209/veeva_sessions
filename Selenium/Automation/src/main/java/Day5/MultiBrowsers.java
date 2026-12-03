@@ -9,7 +9,7 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import java.util.ArrayList;
 import java.util.List;
 
-public class MultipleBrowsers {
+public class MultiBrowsers {
 
     static List<WebDriver> allDrivers = new ArrayList<>();
 
